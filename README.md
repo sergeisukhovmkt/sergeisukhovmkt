@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/mmrl.gif" alt="Market Microstructure Research Lab" width="720">
+</p>
+
 # Sergei Sukhov
 
 Independent researcher in quantitative finance and founder of [Market Microstructure Research Lab (MMRL)](https://mmrls.com), Yerevan.
