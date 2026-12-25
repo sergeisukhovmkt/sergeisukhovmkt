@@ -17,6 +17,7 @@ Each paper has a public repository with code that reproduces its tables and figu
 - **The Bayesian Grossman–Zhou Rule: Drawdown-Constrained Kelly Betting with Parameter Uncertainty** · [SSRN](https://doi.org/10.2139/ssrn.6942459) · [code](https://github.com/sergeisukhovmkt/The-Bayesian-Grossman-Zhou-Rule-Drawdown-Constrained-Kelly-Betting)
 - **Drawdown Mandates and Untradeable Wealth: An Allocation Ceiling for Private Markets** · [SSRN](https://doi.org/10.2139/ssrn.7255538) · [code](https://github.com/sergeisukhovmkt/Drawdown-Mandates-and-Untradeable-Wealth-An-Allocation-Ceiling-for-Private-Markets)
 - **Speed Limits for Liquidity: Queues, Gates, and Runs in Semi-Liquid Funds** · [SSRN](https://doi.org/10.2139/ssrn.7518480) · [code](https://github.com/sergeisukhovmkt/Speed-Limits-for-Liquidity-Queues-Gates-and-Runs-in-Semi-Liquid-Funds)
+- **When New Money Stops: Subscriptions, Buffers and Runs in Interval Funds** · [SSRN](https://doi.org/10.2139/ssrn.7825319) · [code](https://github.com/sergeisukhovmkt/when-new-money-stops)
 
 ## Links
 
